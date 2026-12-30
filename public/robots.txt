@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Allow: /login
+Allow: /register
+Allow: /library
+Allow: /assistance
+Allow: /studio
+Allow: /food
+Disallow: /admin
+Disallow: /contributor
+Disallow: /workspace
+Disallow: /payments
+Disallow: /profile
+
+Sitemap: https://yourdomain.com/sitemap.xml
